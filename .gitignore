@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+*.mp3
+*.wav
+*.mid
+transcription_app/models/
